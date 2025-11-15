@@ -79,7 +79,7 @@ st.markdown (
 #st.subheader('Bootcamp Talento Tech')
 
 
-st.image('/Users/flp/Desktop/ProyectoPython/img/Heading.png')
+st.image("img/Heading.png")
 st.markdown('<a id="inicio"></a><br>')
 
 
